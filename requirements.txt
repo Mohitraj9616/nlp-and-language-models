@@ -1,0 +1,4 @@
+# Lightweight dependencies for NLP fundamentals
+numpy
+jupyter
+matplotlib
